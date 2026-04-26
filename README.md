@@ -1,0 +1,1 @@
+This is minigrep built in Java that takes a search string with a file and searches for that string in the given file. It returns all the lines containing the search string or nothing if no match is found
